@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aplo Privacy Policy</title>
+<style>body{background:#111;color:#eee;font-family:"DM Sans",system-ui,sans-serif;max-width:760px;margin:0 auto;padding:32px 20px;line-height:1.6}
+h1,h2{font-family:Outfit,system-ui,sans-serif;color:#fff}h1{border-bottom:3px solid #E8590C;padding-bottom:8px}h2{color:#E8590C;margin-top:32px}
+code{background:#222;padding:1px 5px;border-radius:4px}a{color:#E8590C}</style></head><body>
+<h1>Aplo Privacy Policy</h1>
+<p><em>Last updated: [DATE YOU PUBLISH]</em></p>
+<p>This policy explains how the Aplo Android app (&quot;Aplo&quot;, &quot;the app&quot;) handles your information. Aplo is made by [DEVELOPER NAME] (&quot;we&quot;). Contact: [SUPPORT EMAIL].</p>
+<h2>The short version</h2>
+<ul>
+<li>Aplo has <strong>no account, no ads, no analytics and no server of its own</strong>.</li>
+<li>What you store in Aplo (profiles, notes, reminders, alarms, settings and voice ID data) stays <strong>on your phone</strong>, in an <strong>encrypted database</strong>.</li>
+<li>Aplo uses the microphone to understand you. <strong>Audio is processed on your phone and is never saved or uploaded.</strong></li>
+<li>We do not collect, sell or share your personal information.</li>
+</ul>
+<h2>1. Information Aplo stores on your phone</h2>
+<p>Aplo stores the following only on your device, inside an encrypted database (SQLCipher, with a key protected by the Android Keystore):</p>
+<ul>
+<li><strong>Profiles:</strong> the name you enter, your assistant&#x27;s name and colour, and an optional photo.</li>
+<li><strong>PIN:</strong> stored as a protected value, not as plain text. It locks each person&#x27;s assistant.</li>
+<li><strong>Notes, reminders, alarms and chat history</strong> you create in the app.</li>
+<li><strong>Voice ID data:</strong> when you complete voice enrollment, Aplo turns short recordings of your voice into a set of numbers (a &quot;voice embedding&quot;) that lets it recognise your voice. The recordings themselves are discarded right away; only the numbers are kept. When a wake phrase is refused, Aplo may keep the numbers from that attempt as an &quot;other voice&quot; sample to improve accuracy. These numbers cannot be played back as audio.</li>
+<li><strong>Settings</strong>, such as hands-free options, Kids mode rules and voice preferences.</li>
+</ul>
+<p>We never receive any of this information. Android&#x27;s cloud backup is turned off for Aplo, so this data is not copied to Google Drive either.</p>
+<h2>2. Microphone</h2>
+<p>Aplo uses the microphone only:</p>
+<ul>
+<li>when you tap the microphone button, during voice enrollment, or</li>
+<li>when you turn on <strong>hands-free mode</strong> (beta). Hands-free listens for your wake phrase (&quot;Hey&quot; plus your assistant&#x27;s name) and always shows a notification while it is on. You can turn it off at any time in Settings &gt; Voice and hands-free.</li>
+</ul>
+<p>Speech recognition and voice ID run <strong>on your phone</strong> using offline models. Audio is kept in memory only while it is being processed and is <strong>never saved to storage or sent over the internet</strong>.</p>
+<h2>3. Contacts and phone calls</h2>
+<p>If you ask Aplo to call someone, Aplo asks for permission to read your contacts so it can find the number, and for permission to place calls. Aplo asks you to confirm before it calls. Contacts are read on your phone only and are never uploaded. If you do not grant these permissions, Aplo opens your phone&#x27;s dialer instead.</p>
+<h2>4. Notifications, alarms and reminders</h2>
+<p>Aplo uses notifications and exact alarms so your reminders and alarms go off on time, and re-schedules them after your phone restarts. Aplo can also ask your Clock app to set an alarm.</p>
+<h2>5. Internet use</h2>
+<p>Aplo connects to the internet only to <strong>download its offline voice models</strong> (about 67 MB, once) from the model publishers&#x27; servers (alphacephei.com for speech recognition and huggingface.co for voice ID). Like any download, those servers receive standard technical information such as your IP address. Aplo does not send them any of your personal data. All connections use HTTPS.</p>
+<h2>6. Questions Aplo cannot answer (hand-off to other apps)</h2>
+<p>When Aplo cannot answer a question, it can open an AI app that is <strong>already installed</strong> on your phone (for example ChatGPT, Gemini, Claude, Copilot, Perplexity or DeepSeek), or Android&#x27;s share menu, with <strong>only your question</strong> typed in. You decide whether to send it in that app. From then on, that app&#x27;s own privacy policy applies. Aplo never passes your notes, contacts or history to these apps.</p>
+<h2>7. Kids mode</h2>
+<p>Kids mode is a parental tool for a child&#x27;s profile on a shared phone. Its settings can only be changed with the parent&#x27;s PIN. In Kids mode, calls and opening apps are blocked unless a parent approves, questions are not handed to AI apps unless a parent turns that on, and an on-device word filter checks questions and answers. Aplo does not collect any information from children; everything stays on the device. No filter is perfect, and Kids mode does not replace adult supervision.</p>
+<h2>8. Backups</h2>
+<p>You can create an encrypted backup file (<code>.aplo</code>) protected by a password you choose, and save it where you decide. We never receive this file. If you share or upload it yourself, that is under your control.</p>
+<h2>9. Deleting your data</h2>
+<ul>
+<li><strong>Settings &gt; Your data &gt; Delete all</strong> deletes the current profile, or all app data if it is the last profile.</li>
+<li>Uninstalling Aplo removes all of its data from your phone.</li>
+</ul>
+<p>Because we hold no copy of your data, there is nothing for us to delete on our side.</p>
+<h2>10. Data sharing and selling</h2>
+<p>We do not sell, rent or share your personal information with anyone. Aplo contains no advertising or analytics SDKs.</p>
+<h2>11. Security</h2>
+<p>Your data is stored in an encrypted database, the encryption key is protected by the Android Keystore, each assistant is protected by a PIN, and network connections are HTTPS only.</p>
+<h2>12. Children&#x27;s privacy</h2>
+<p>Aplo is intended for use by adults and families. A parent or guardian sets up and controls any child&#x27;s profile. We do not knowingly collect personal information from anyone, including children.</p>
+<h2>13. Changes to this policy</h2>
+<p>If this policy changes, we will update this page and the &quot;Last updated&quot; date.</p>
+<h2>14. Contact</h2>
+<p>Questions? Email [SUPPORT EMAIL].</p>
+</body></html>
