@@ -5,58 +5,85 @@
 h1,h2{font-family:Outfit,system-ui,sans-serif;color:#fff}h1{border-bottom:3px solid #E8590C;padding-bottom:8px}h2{color:#E8590C;margin-top:32px}
 code{background:#222;padding:1px 5px;border-radius:4px}a{color:#E8590C}</style></head><body>
 <h1>Aplo Privacy Policy</h1>
-<p><em>Last updated: [8 Dec 2026]</em></p>
-<p>This policy explains how the Aplo Android app (&quot;Aplo&quot;, &quot;the app&quot;) handles your information. Aplo is made by [DEVELOPER NAME] (&quot;we&quot;). Contact: [SUPPORT EMAIL].</p>
+<p><em>Last updated: 28 December 2026</em></p>
+<p>This policy explains how the Aplo Android app ("Aplo", "the app") handles your information. Some features described here need version 1.15.0 or later. Aplo is made by SenseGuard ("we"). Contact: aplo.official.pk@gmail.com.</p>
 <h2>The short version</h2>
 <ul>
-<li>Aplo has <strong>no account, no ads, no analytics and no server of its own</strong>.</li>
-<li>What you store in Aplo (profiles, notes, reminders, alarms, settings and voice ID data) stays <strong>on your phone</strong>, in an <strong>encrypted database</strong>.</li>
-<li>Aplo uses the microphone to understand you. <strong>Audio is processed on your phone and is never saved or uploaded.</strong></li>
-<li>We do not collect, sell or share your personal information.</li>
+<li>Aplo has <strong>no account, no ads, no analytics and no server of its own</strong>. We never receive your information.</li>
+<li>What you store in Aplo stays <strong>on your phone</strong>.</li>
+<li>Your voice is turned into text <strong>on your phone</strong>, by Aplo's own speech models. Aplo never saves or uploads your voice recordings.</li>
+<li>Phone control (Android's Accessibility permission) and reading notifications are <strong>off until you turn them on</strong>. Aplo uses them only to carry out a command you give.</li>
+<li>We do not sell your personal information.</li>
 </ul>
-<h2>1. Information Aplo stores on your phone</h2>
-<p>Aplo stores the following only on your device, inside an encrypted database (SQLCipher, with a key protected by the Android Keystore):</p>
+<h2>1. Information Aplo keeps on your phone</h2>
 <ul>
-<li><strong>Profiles:</strong> the name you enter, your assistant&#x27;s name and colour, and an optional photo.</li>
-<li><strong>PIN:</strong> stored as a protected value, not as plain text. It locks each person&#x27;s assistant.</li>
-<li><strong>Notes, reminders, alarms and chat history</strong> you create in the app.</li>
-<li><strong>Voice ID data:</strong> when you complete voice enrollment, Aplo turns short recordings of your voice into a set of numbers (a &quot;voice embedding&quot;) that lets it recognise your voice. The recordings themselves are discarded right away; only the numbers are kept. When a wake phrase is refused, Aplo may keep the numbers from that attempt as an &quot;other voice&quot; sample to improve accuracy. These numbers cannot be played back as audio.</li>
-<li><strong>Settings</strong>, such as hands-free options, Kids mode rules and voice preferences.</li>
+<li><strong>Profiles:</strong> the name you enter, your assistant's name and colour, and an optional photo.</li>
+<li><strong>Notes, reminders, alarms, tasks and chat history</strong> you create in the app.</li>
+<li><strong>Your lock:</strong> if you choose a PIN or password, only a protected version is kept, never the text. If you choose fingerprint, Android checks it and only tells Aplo yes or no.</li>
+<li><strong>Voice ID data:</strong> when you teach Aplo your voice, it turns short recordings into numbers that let it recognise you. The recordings are discarded right away and the numbers are kept encrypted. They cannot be played back as audio. When a wake phrase is refused, Aplo may keep the numbers of that attempt to become more accurate.</li>
+<li><strong>Learned commands:</strong> which commands you use often (for example "open WhatsApp" or "call Ahmed"), and numbers that describe how you say them. Notes, reminders, messages and searches are not part of this list. You can clear it in Settings &gt; Voice and hands-free &gt; Advanced options &gt; "What I say often".</li>
+<li><strong>Settings,</strong> and a short technical log of the last 20 hands-free events. The log holds the time, the profile name and the kind of command, not your recordings.</li>
 </ul>
-<p>We never receive any of this information. Android&#x27;s cloud backup is turned off for Aplo, so this data is not copied to Google Drive either.</p>
-<h2>2. Microphone</h2>
-<p>Aplo uses the microphone only:</p>
+<p>Profiles, notes, reminders and similar content are kept in an encrypted database whose key is protected by the Android Keystore. Learned commands, settings and the technical log are kept in Aplo's private app storage, which other apps cannot normally read. Android's cloud backup is turned off for Aplo.</p>
+<h2>2. Microphone and speech</h2>
+<p>Aplo uses the microphone:</p>
 <ul>
-<li>when you tap the microphone button, during voice enrollment, or</li>
-<li>when you turn on <strong>hands-free mode</strong> (beta). Hands-free listens for your wake phrase (&quot;Hey&quot; plus your assistant&#x27;s name) and always shows a notification while it is on. You can turn it off at any time in Settings &gt; Voice and hands-free.</li>
+<li>when you tap the microphone button, teach Aplo your voice or your commands, or unlock your assistant by voice; and</li>
+<li>while <strong>hands-free mode</strong> is on. Aplo then listens for "Hey" and your assistant's name, also when the app is closed, and always shows a notification. You can pause it or turn it off at any time. If you choose Aplo as your phone's assistant, listening can start again by itself after a restart.</li>
 </ul>
-<p>Speech recognition and voice ID run <strong>on your phone</strong> using offline models. Audio is kept in memory only while it is being processed and is <strong>never saved to storage or sent over the internet</strong>.</p>
-<h2>3. Contacts and phone calls</h2>
-<p>If you ask Aplo to call someone, Aplo asks for permission to read your contacts so it can find the number, and for permission to place calls. Aplo asks you to confirm before it calls. Contacts are read on your phone only and are never uploaded. If you do not grant these permissions, Aplo opens your phone&#x27;s dialer instead.</p>
-<h2>4. Notifications, alarms and reminders</h2>
-<p>Aplo uses notifications and exact alarms so your reminders and alarms go off on time, and re-schedules them after your phone restarts. Aplo can also ask your Clock app to set an alarm.</p>
-<h2>5. Internet use</h2>
-<p>Aplo connects to the internet only to <strong>download its offline voice models</strong> (about 67 MB, once) from the model publishers&#x27; servers (alphacephei.com for speech recognition and huggingface.co for voice ID). Like any download, those servers receive standard technical information such as your IP address. Aplo does not send them any of your personal data. All connections use HTTPS.</p>
-<h2>6. Questions Aplo cannot answer (hand-off to other apps)</h2>
-<p>When Aplo cannot answer a question, it can open an AI app that is <strong>already installed</strong> on your phone (for example ChatGPT, Gemini, Claude, Copilot, Perplexity or DeepSeek), or Android&#x27;s share menu, with <strong>only your question</strong> typed in. You decide whether to send it in that app. From then on, that app&#x27;s own privacy policy applies. Aplo never passes your notes, contacts or history to these apps.</p>
-<h2>7. Kids mode</h2>
-<p>Kids mode is a parental tool for a child&#x27;s profile on a shared phone. Its settings can only be changed with the parent&#x27;s PIN. In Kids mode, calls and opening apps are blocked unless a parent approves, questions are not handed to AI apps unless a parent turns that on, and an on-device word filter checks questions and answers. Aplo does not collect any information from children; everything stays on the device. No filter is perfect, and Kids mode does not replace adult supervision.</p>
-<h2>8. Backups</h2>
-<p>You can create an encrypted backup file (<code>.aplo</code>) protected by a password you choose, and save it where you decide. We never receive this file. If you share or upload it yourself, that is under your control.</p>
-<h2>9. Deleting your data</h2>
+<p>The wake phrase, Voice ID and your commands are processed by speech models that run on your phone, in English and in Urdu. Aplo holds the audio in memory only while it works on it. It never saves it, never uploads it and does not pass it to another speech service.</p>
+<p><strong>When another app asks.</strong> Android expects the phone's assistant app to offer speech recognition to other apps. If you choose Aplo as your phone's assistant and another app asks for it, Aplo passes that request on to the speech service that came with your phone, such as Speech Services by Google, and keeps nothing. That service's own privacy policy applies.</p>
+<p><strong>Aplo's speaking voice.</strong> Aplo speaks with the text-to-speech voices installed on your phone. If you choose a voice marked "needs internet", the provider of that voice receives the text that is spoken, which can include a reminder or a notification you asked to hear. Voices without that mark work on your phone.</p>
+<h2>3. Phone control (Accessibility)</h2>
+<p>Aplo can use Android's <strong>AccessibilityService API</strong> so that you can use your phone by voice. It is optional and off. Aplo first shows you a page that explains it. Only after you tap "I agree" there, and turn on the switch in Android's Accessibility settings, can it be used.</p>
+<p><strong>What it does, only when you give the command:</strong> scroll or swipe, go back, go to the home screen, show recent apps, notifications or quick settings, tap a button you name, type text you dictate, take a screenshot, lock the screen, and press Send in WhatsApp after you said yes to the message.</p>
+<p><strong>What it accesses:</strong> to carry out a command that taps, types or sends, Aplo reads the text, button names and text fields on the screen at that moment.</p>
+<p><strong>What happens to it:</strong> this information is used on your phone to carry out that one command. It is not stored, not sent to us or anyone else, and not used for advertising or analytics. A screenshot is saved by Android in your own gallery.</p>
+<p><strong>Limits:</strong> Aplo does not use phone control while the phone is locked, does not type into password fields, and asks you before it presses buttons such as Pay, Buy or Delete. It does not act without a command from you.</p>
+<p>You can turn it off at any time in Android Settings &gt; Accessibility &gt; Aplo. The rest of Aplo keeps working.</p>
+<h2>4. Reading notifications</h2>
+<p>If you turn on notification access, you can say "read my notifications". Aplo then reads the app name, title and text of your newest notifications aloud. It does this only when you ask and only while the phone is unlocked. It keeps no copy and sends them nowhere. People near you can hear them. You can turn this off at any time in Android's notification access settings.</p>
+<h2>5. Contacts, calls and messages</h2>
 <ul>
-<li><strong>Settings &gt; Your data &gt; Delete all</strong> deletes the current profile, or all app data if it is the last profile.</li>
-<li>Uninstalling Aplo removes all of its data from your phone.</li>
+<li><strong>Contacts:</strong> if you allow it, Aplo reads contact names and numbers on your phone to find the person you want to call or message, and to recognise names you say. Contacts are never uploaded.</li>
+<li><strong>Calls:</strong> Aplo asks you to confirm before it starts a call. If you have not allowed calls, Aplo in the app opens your phone's dialer instead. With your permission it can also answer or reject a call when you say so. Aplo does not record calls and does not read your call history.</li>
+<li><strong>WhatsApp:</strong> when you ask for a message or call, Aplo passes the number and your text to WhatsApp on your phone. WhatsApp's own privacy policy applies.</li>
 </ul>
-<p>Because we hold no copy of your data, there is nothing for us to delete on our side.</p>
-<h2>10. Data sharing and selling</h2>
-<p>We do not sell, rent or share your personal information with anyone. Aplo contains no advertising or analytics SDKs.</p>
-<h2>11. Security</h2>
-<p>Your data is stored in an encrypted database, the encryption key is protected by the Android Keystore, each assistant is protected by a PIN, and network connections are HTTPS only.</p>
-<h2>12. Children&#x27;s privacy</h2>
-<p>Aplo is intended for use by adults and families. A parent or guardian sets up and controls any child&#x27;s profile. We do not knowingly collect personal information from anyone, including children.</p>
-<h2>13. Changes to this policy</h2>
-<p>If this policy changes, we will update this page and the &quot;Last updated&quot; date.</p>
-<h2>14. Contact</h2>
-<p>Questions? Email [SUPPORT EMAIL].</p>
+<h2>6. Other permissions</h2>
+<ul>
+<li><strong>Display over other apps:</strong> to open the app you ask for while Aplo is closed. Aplo shows only a small card such as "Opening Camera".</li>
+<li><strong>Modify system settings and Do Not Disturb access:</strong> to change brightness or silent mode when you ask.</li>
+<li><strong>Notifications, exact alarms and start after reboot:</strong> so your reminders and alarms go off on time.</li>
+</ul>
+<p>Each of these can be refused. Only the commands that need it then stop working.</p>
+<h2>7. Internet use</h2>
+<p>Aplo itself uses the internet to <strong>download its speech and voice models</strong>, about 171 MB in total for English, once, and 42 MB more if you use Urdu. They come from alphacephei.com and github.com (speech) and huggingface.co (Voice ID). Like any download, these servers receive technical information such as your IP address. Aplo sends them none of your personal data. Downloads use HTTPS.</p>
+<h2>8. When Aplo passes something to another app</h2>
+<p>This happens on your phone, when you ask for it:</p>
+<ul>
+<li><strong>A question Aplo cannot answer:</strong> Aplo can open an AI app already on your phone (for example Claude, ChatGPT, Gemini, Copilot, Perplexity or DeepSeek), or Android's share menu, with only your question filled in.</li>
+<li><strong>Searches, videos and directions:</strong> your search words are opened in an app such as Google, YouTube or Maps.</li>
+<li><strong>Alarms and timers:</strong> the time and label can be passed to your Clock app.</li>
+</ul>
+<p>From then on, the other app's own privacy policy applies. Aplo does not add your notes, contacts or history.</p>
+<h2>9. Kids mode and children</h2>
+<p>Aplo is intended for adults, who can set up a profile for a child on a shared phone. Its settings can only be changed with the parent's PIN. Unless a parent approves, a child profile cannot make calls, send messages, search, use phone control, hear notifications or open apps the parent has not allowed. Questions are not passed to AI apps unless a parent turns that on, and a word filter on the phone checks questions and answers. No filter is perfect, and Kids mode does not replace adult supervision. We do not knowingly receive personal information from anyone, including children.</p>
+<h2>10. Backups</h2>
+<p>You can create a backup file (<code>.aplo</code>) of your own profile, encrypted with a password you choose, and save it where you want. It contains your profile, notes, reminders, alarms and tasks. It does not contain your PIN, Voice ID data or learned commands. We never receive this file. If you share or upload it yourself, that is under your control.</p>
+<h2>11. Keeping and deleting your data</h2>
+<p>Your data stays on your phone until you delete it.</p>
+<ul>
+<li><strong>Settings &gt; Your data &gt; Delete all</strong> deletes the current profile and its data. If it is the last profile, everything in the app is deleted.</li>
+<li>Uninstalling Aplo removes its data from your phone. Backup files and screenshots you saved elsewhere stay until you delete them.</li>
+</ul>
+<p>We hold no copy of your data, so there is nothing for us to delete.</p>
+<h2>12. Sharing and selling</h2>
+<p>We do not sell or rent your personal information, and Aplo contains no advertising or analytics SDKs. Information goes to others only as described in sections 2, 5 and 8: to the apps you ask Aplo to use, and to the provider of an online speaking voice if you choose one.</p>
+<h2>13. Security</h2>
+<p>Profiles, notes, reminders and Voice ID data are stored encrypted, with a key protected by the Android Keystore. You can lock your assistant with a PIN, password, fingerprint or your voice. All connections Aplo makes use HTTPS.</p>
+<h2>14. Changes to this policy</h2>
+<p>If this policy changes, we will update this page and the "Last updated" date.</p>
+<h2>15. Contact</h2>
+<p>Questions? Email aplo.official.pk@gmail.com.</p>
 </body></html>
+
